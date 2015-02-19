@@ -1,0 +1,10 @@
+# Welcome to the JdeRobot wiki!
+
+## Releases
+
+* [JdeRobot 5.2.4-RC1 (22th July 2014)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_524-RC1)
+* [JdeRobot 5.2.3 (22th February 2014)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_523)
+* [JdeRobot 5.2.2 (4th February 2014)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_522)
+* [JdeRobot 5.2.1 (21th October de 2013)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_521)
+
+## How to contribute
