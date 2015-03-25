@@ -3,6 +3,8 @@ For both users and developers, it's highly recommended to read this wiki page to
 ## What is JdeRobot
 `JdeRobot` is a collection of components that communicate between them through [ICE middleware](https://zeroc.com/ice.html). These components use a set of defined interfaces to interact with each other, being this the only coupling mechanism between components. This way we can achieve what we were trying with older versions of `JdeRobot`, a components-based architecture, but without the drawbacks of trying to program middleware related code.
 
+For better and deep understanding about `JdeRobot`, reading papers are highly recommended, such as [Jderobot open source framework for robotic, computer vision and home automation applications](https://github.com/RoboticsURJC/JdeRobot/blob/master/doc/paper-autonomous_robots/jderobot.tex) and [Recent advances in the JdeRobot framework for robot programming](http://gsyc.es/jmplaza/papers/robocity2013-jderobot.pdf), more publications can be found [here](http://gsyc.es/jmplaza/publications.html).
+
 ## JdeRobot Dependencies
 `JdeRobot` has different external dependencies to build its structure. There are two types of dependencies: necessary dependencies and optional dependencies. The necessary ones are needed to compile and install the basics of `JdeRobot`, that is, all its libraries and interfaces that are needed for the components or to develop components that use JdeRobot. The optional ones are needed just for some components, but are not really necessary unless you want to use some feature coming with some specific component. For instance, the component `gazeboserver` uses `Gazebo`, a 3D robot simulator, so to use this component you must install `Gazebo` first.
 
