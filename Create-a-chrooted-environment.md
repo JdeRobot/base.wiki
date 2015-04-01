@@ -44,7 +44,7 @@ This manual will follow the steps specified in the [official page of Ubuntu](htt
   - **users** list of users that are allowed access to the chroot.
 
 
-    see [schroot.config](http://manpages.ubuntu.com/manpages/hardy/man5/schroot.conf.5.html) for futher information.
+    see [schroot.config](http://manpages.ubuntu.com/manpages/hardy/man5/schroot.conf.5.html) for further information.
 
 4. Run Debootstrap. This step will download and unpack a basic ubuntu or debian system to the chroot directory we created in step 2.
 
