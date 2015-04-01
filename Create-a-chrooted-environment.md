@@ -118,6 +118,10 @@ And that's it! Now we have a whole very basic system in which we can test out pr
 
   [PerlGeek troubleshooting](http://perlgeek.de/en/article/set-up-a-clean-utf8-environment)
 
+  [Schroot conf manual](http://manpages.ubuntu.com/manpages/hardy/man5/schroot.conf.5.html)
+
+  [Debootstap manual](http://manpages.ubuntu.com/manpages/trusty/en/man8/debootstrap.8.html)
+
 
 
 
