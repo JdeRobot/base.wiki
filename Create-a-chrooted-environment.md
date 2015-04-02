@@ -110,6 +110,13 @@ And that's it! Now we have a whole very basic system in which we can test out pr
 
     `sudo cp /etc/resolv.conf /var/chroot/trusty_x64/etc/resolv.conf`
 
+* You might want to have the proper sources.list in order to be able to install packages from Ubuntu official repositories like universe or multiverse, and the security updates. If you make a chroot installation, the sources.list will be the most basic one, like:
+
+    deb http://archive.ubuntu.com/ubuntu trusty main
+
+  You can generate a more complete sources.list file in this pages [Ubuntu](http://repogen.simplylinux.ch/
+) and [Debian](http://debgen.simplylinux.ch/)
+
 ##External Links
 
   [Ubuntu official chroot manual](https://help.ubuntu.com/community/BasicChroot)
@@ -121,6 +128,10 @@ And that's it! Now we have a whole very basic system in which we can test out pr
   [Schroot conf manual](http://manpages.ubuntu.com/manpages/hardy/man5/schroot.conf.5.html)
 
   [Debootstap manual](http://manpages.ubuntu.com/manpages/trusty/en/man8/debootstrap.8.html)
+
+  [Sources.list for Ubuntu](http://repogen.simplylinux.ch/)
+
+  [Sources.list for Debian](http://debgen.simplylinux.ch/)
 
 
 
