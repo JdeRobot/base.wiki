@@ -112,7 +112,7 @@ And that's it! Now we have a whole very basic system in which we can test out pr
 
 * You might want to have the proper sources.list in order to be able to install packages from Ubuntu official repositories like universe or multiverse, and the security updates. If you make a chroot installation, the sources.list will be the most basic one, like:
 
-    deb http://archive.ubuntu.com/ubuntu trusty main
+    `deb http://archive.ubuntu.com/ubuntu trusty main`
 
   You can generate a more complete sources.list file in this pages [Ubuntu](http://repogen.simplylinux.ch/
 ) and [Debian](http://debgen.simplylinux.ch/)
