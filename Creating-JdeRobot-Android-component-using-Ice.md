@@ -69,3 +69,4 @@ At present there are three jderobot android components.
 
 * Official manual page of [Eclipse Plug-In](https://doc.zeroc.com/display/Ice/Eclipse+Plug-in)
 * The sample programs of Ice for android are available [here](https://zeroc.com/download.html#demo). They are present in Ice-3.5.1-demos/demoj/android/ . There are 3 demos explaining Ice usage. You can find their info [here](https://zeroc.com/android.html).
+*The official doc for eclipse plug in is [here](https://doc.zeroc.com/display/Ice/Eclipse+Plug-in).
