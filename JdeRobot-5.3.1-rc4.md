@@ -5,3 +5,7 @@
 * [[PR #310](https://github.com/RoboticsURJC/JdeRobot/pull/310)] New distribution folders added. Tools and drivers folders instead components folder. Will be migrated progressively
 * [[PR #326](https://github.com/RoboticsURJC/JdeRobot/pull/326)] Added easyIceLib in the rest of the JdeRobot components.
 * [[PR #335](https://github.com/RoboticsURJC/JdeRobot/pull/335)] Removed encoders for simulated pioneer, it uses pose3D exclusively now.
+
+### Tag
+
+[JdeRobot 5.3.1-rc4](https://github.com/RoboticsURJC/JdeRobot/tree/JdeRobot-5.3.1-rc4)
