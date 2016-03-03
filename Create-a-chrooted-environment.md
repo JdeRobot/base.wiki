@@ -18,9 +18,9 @@ This manual will follow the steps specified in the [official page of Ubuntu](htt
 
     `sudo apt-get install debootstrap schroot`
 
-2. Create a folder where the chroot is going to be installed. You need to make the folder using administrator permission (with _sudo_ i.e). We will put the chroot up in _/var/chroot/trusty_x64_
+2. Create a folder where the chroot is going to be installed. We will put the chroot up in _/var/chroot/trusty_x64_
 
-    `sudo mkdir /var/chroot && sudo mkdir /var/chroot/trusty_x64`
+    `sudo sudo mkdir -p /var/chroot/trusty_x64`
 
 3. Create a configuration file for schroot. For our example, we will create a file named trusty_x64.conf in _/etc/schroot/chroot.d/_
 
