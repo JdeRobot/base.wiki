@@ -2,6 +2,7 @@
 
 ## Releases
 
+* [JdeRobot 5.3.1 summary (April2016)](https://github.com/RoboticsURJC/JdeRobot/wiki/JdeRobot-5.3.1-summary)
 * [JdeRobot 5.3.1-rc4 (28 February 2016)](https://github.com/RoboticsURJC/JdeRobot/wiki/JdeRobot-5.3.1-rc4)
 * [JdeRobot 5.2.4-RC1 (22th July 2014)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_524-RC1)
 * [JdeRobot 5.2.3 (22th February 2014)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_523)
