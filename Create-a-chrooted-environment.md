@@ -92,7 +92,45 @@ This manual will follow the steps specified in the [official page of Ubuntu](htt
 /tmp            /tmp            none    rw,bind         0       0
 ```
 
-And that's it! Now we have a whole very basic system in which we can test out programs and libraries. 
+And that's it! Now we have a whole very basic system in which we can test out programs and libraries.
+
+##Extra configuration
+
+### Enable autocomplete in terminal
+
+Inside your chroot environment (not host system):
+
+* Install the bash-completion program
+
+
+```
+    sudo apt-get install bash-completion
+    sudo apt-get update 
+
+```
+
+* uncomment completion section from ```/etc/bash.bashrc```
+
+```
+# enable bash completion in interactive shells
+if ! shopt -oq posix; then
+  if [ -f /usr/share/bash-completion/bash_completion ]; then
+    . /usr/share/bash-completion/bash_completion
+  elif [ -f /etc/bash_completion ]; then
+    . /etc/bash_completion
+  fi
+fi
+```
+* comment out completion section from ```~/.bashrc```
+
+```
+# enable programmable completion features (you don't need to enable
+# this, if it's already enabled in /etc/bash.bashrc and /etc/profile
+# sources /etc/bash.bashrc).
+#if [ -f /etc/bash_completion ] && ! shopt -oq posix; then
+#    . /etc/bash_completion
+#fi
+```
 
 ##Troubleshooting
 
