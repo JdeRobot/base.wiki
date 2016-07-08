@@ -92,6 +92,10 @@ This manual will follow the steps specified in the [official page of Ubuntu](htt
 /tmp            /tmp            none    rw,bind         0       0
 ```
 
+Finally, to ensure you have a good DNS configuration, you may want to copy the resolv.conf file from the host system to your chroot environment
+
+```sudo cp /etc/resolv.conf /var/chroot/trusty_64/etc/resolv.conf```
+
 And that's it! Now we have a whole very basic system in which we can test out programs and libraries.
 
 ##Extra configuration
@@ -131,6 +135,31 @@ fi
 #    . /etc/bash_completion
 #fi
 ```
+### Open graphical programs in the chroot
+
+* Install the ```xhost``` and ```xnest``` packages.
+
+Ensure that /proc is mounted and DNS resolution is set-up within the chroot (see above).
+* In the host system type the following into a Terminal:
+```
+    Xnest -ac :1
+```
+(A blank Xnest window should appear).
+
+* While in the chroot shell, type the following:
+```
+    export DISPLAY=localhost:1
+```
+
+'''NOTE: If you have problems starting graphical applications, type the above command again, but replace localhost with 127.0.0.1 '''
+
+Start a window manager inside the chroot. For example, install the ```metacity (sudo apt-get install metacity)``` package and type:
+
+```
+    metacity &
+```
+
+Start a graphical application inside the chroot (like gedit - making sure that you installed it in the chroot first -). It should appear in the Xnest window. 
 
 ##Troubleshooting
 
