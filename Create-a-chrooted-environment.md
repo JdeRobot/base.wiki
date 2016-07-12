@@ -159,7 +159,7 @@ Start a window manager inside the chroot. For example, install the ```metacity (
     metacity &
 ```
 
-Another alternative (more usable) is to share the graphics of the host with the chrooted environment. To do that, you only have to:
+**Another alternative** (more usable) is to share the graphics of the host with the chrooted environment. To do that, you only have to:
 
 * In the host type:
 
