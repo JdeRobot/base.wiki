@@ -159,6 +159,28 @@ Start a window manager inside the chroot. For example, install the ```metacity (
     metacity &
 ```
 
+Another alternative (more usable) is to share the graphics of the host with the chrooted environment. To do that, you only have to:
+
+* In the host type:
+
+```
+xauth list
+```
+  It will show a cookie like ```juego/unix:0  MIT-MAGIC-COOKIE-1  36390bfe2372845abd60291d2e3e42c4``` Copy that.
+
+* In the chroot add the cookie to xauth:
+
+```
+xauth add juego/unix:0  MIT-MAGIC-COOKIE-1  36390bfe2372845abd60291d2e3e42c4
+```
+* And export the display variable:
+
+```
+export DISPLAY=:0
+```
+
+An that's it, now you can run graphical applications like xcalc in your chroot!
+
 Start a graphical application inside the chroot (like gedit - making sure that you installed it in the chroot first -). It should appear in the Xnest window. 
 
 ##Troubleshooting
