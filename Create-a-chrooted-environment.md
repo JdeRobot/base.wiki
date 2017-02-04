@@ -48,11 +48,11 @@ This manual will follow the steps specified in the [official page of Ubuntu](htt
 
 4. Run Debootstrap. This step will download and unpack a basic ubuntu or debian system to the chroot directory we created in step 2.
 
-    `sudo debootstrap --variant=buildd --arch amd64 trusty /var/chroot/trusty_x64 http://archive.ubuntu.com/ubuntu`
+    `sudo debootstrap --variant=buildd --arch amd64 trusty /var/chroot/trusty_x64 http://mirror.hmc.edu/ubuntu`
 
     In our example, we are creating a chroot of an Ubuntu 14.04 64-bit distribution, but this command allows some different commands that can satisfy our needs, for instance, if we want to install the same distribution but the 32-bit version, we have to type:
 
-    `sudo debootstrap --variant=buildd --arch i386 trusty /var/chroot/trusty http://archive.ubuntu.com/ubuntu`
+    `sudo debootstrap --variant=buildd --arch i386 trusty /var/chroot/trusty http://mirror.hmc.edu/ubuntu`
 
     Note that we have to do the proper changes creating a different schroot configuration file (i.e. _/etc/schroot/chroot.d/trusty_) and a different folder for the new chroot (i.e. _/var/chroot/trusty_)
 
