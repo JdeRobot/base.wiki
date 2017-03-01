@@ -46,12 +46,12 @@ Some libraries are required to compile, link and run `JdeRobot`. As for `JdeRobo
 
 GStreamer is a streaming media framework, based on graphs of filters which operate on media data. Applications using this library can do anything from real-time sound processing to playing videos, and just about anything else media-related. Its plugin-based architecture means that new data types or processing capabilities can be added simply by installing new plug-ins.
 
-This framework is used for Camera component interface impletentations. JdeRobot 5.0 Components, such us cameraserver requieres this libraries and development packages.
+This framework is used for Camera component interface implementations. JdeRobot 5.0 Components, such us cameraserver requires this libraries and development packages.
 
     sudo apt-get install libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev
 
 ### Ice
-The new version of JdeRobot requieres this GNU component as a feature for communicating different JdeRobot components in order to make them work together in a distributed system environment.
+The new version of JdeRobot requires this GNU component as a feature for communicating different JdeRobot components in order to make them work together in a distributed system environment.
 
 __Ice__, stands for **Internet Communications Engine**. The software consists of a set of services that allows multiple processes running on one or more machines to interact. It is an object-oriented middleware that provides object-oriented Remote Procedure Call, grid computing and Publish/Subscribe functionality developed by ZeroC and dual-licensed under the GNU GPL and a proprietary license. As a high-performance Internet communications platform, Ice includes a wealth of layered services and plug-ins.
 
@@ -71,7 +71,7 @@ You must install Slice translators. It lets you get translation like: [Slice def
     sudo apt-get install ice34-translators
 
 #### Ice Services
-Ice is more than just an RPC platform. Besides fully-featured and high-performance RPC, Ice provides a number of services. These services supply functionality that most distributed applications require, such as event distribution or persistence. See [here](https://zeroc.com/services.html) for more details.
+Ice is more than just an RPC platform. Besides fully-featured and high-performance RPC, Ice provides a number of services. These services supply functionalities that most distributed applications require, such as event distribution or persistence. See [here](https://zeroc.com/services.html) for more details.
 
 ##### IceGrid
 It basically decouples clients from their servers. For example: if you're gonna use some ICE camera server component you don't need to care about its IP address.
@@ -81,7 +81,7 @@ It's an efficient publish/subscribe service for Ice applications.
 
 First, **ice34-slice** component has to be installed (ice*-slice). This package installs the Slice language definitions of standard Ice services on _/usr/share/slice_. You will find further information in the [ZeroC home page](http://www.zeroc.com/ice.html) and in the non-free package zeroc-ice-manual.
 
-It's also neccesary to install **ICE translator** module, **ice34-translators**(ice\*-translators). For a developing environment, it's also requiered the installation of **libzeroc-ice34-dev** package with any dependency. Finally, if any ICE service, such us, Icegrid or Icestorm, is going to be used, **ice34-services** (ice*-services) is requiered.
+It's also necesary to install **ICE translator** module, **ice34-translators**(ice\*-translators). For a developing environment, it's also required the installation of **libzeroc-ice34-dev** package with any dependency. Finally, if any ICE service, such us, Icegrid or Icestorm, is going to be used, **ice34-services** (ice*-services) is required.
 
     sudo apt-get install ice34-slice ice34-translators libzeroc-ice34-dev ice34-services
 
