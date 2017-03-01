@@ -81,7 +81,7 @@ It's an efficient publish/subscribe service for Ice applications.
 
 First, **ice34-slice** component has to be installed (ice*-slice). This package installs the Slice language definitions of standard Ice services on _/usr/share/slice_. You will find further information in the [ZeroC home page](http://www.zeroc.com/ice.html) and in the non-free package zeroc-ice-manual.
 
-It's also necesary to install **ICE translator** module, **ice34-translators**(ice\*-translators). For a developing environment, it's also required the installation of **libzeroc-ice34-dev** package with any dependency. Finally, if any ICE service, such us, Icegrid or Icestorm, is going to be used, **ice34-services** (ice*-services) is required.
+It's also necessary to install **ICE translator** module, **ice34-translators**(ice\*-translators). For a developing environment, it's also required the installation of **libzeroc-ice34-dev** package with any dependency. Finally, if any ICE service, such us, Icegrid or Icestorm, is going to be used, **ice34-services** (ice*-services) is required.
 
     sudo apt-get install ice34-slice ice34-translators libzeroc-ice34-dev ice34-services
 
