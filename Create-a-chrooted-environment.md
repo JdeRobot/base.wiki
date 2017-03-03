@@ -94,7 +94,7 @@ This manual will follow the steps specified in the [official page of Ubuntu](htt
 
 Finally, to ensure you have a good DNS configuration, you may want to copy the resolv.conf file from the host system to your chroot environment
 
-```sudo cp /etc/resolv.conf /var/chroot/trusty_64/etc/resolv.conf```
+```sudo cp /etc/resolv.conf /var/chroot/trusty_x64/etc/resolv.conf```
 
 And that's it! Now we have a whole very basic system in which we can test out programs and libraries.
 
