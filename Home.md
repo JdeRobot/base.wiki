@@ -2,6 +2,8 @@
 
 ## Releases
 
+* [JdeRobot 5.4.2 summary (July2016)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.4.2)
+* [JdeRobot 5.4.1 summary (July2016)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.4.1)
 * [JdeRobot 5.4.0 summary (July2016)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.4.0)
 * [JdeRobot 5.3.3 summary (June2016)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.3.3)
 * [JdeRobot 5.3.1 summary (April2016)](https://github.com/RoboticsURJC/JdeRobot/wiki/JdeRobot-5.3.1-summary)
