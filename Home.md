@@ -2,7 +2,7 @@
 
 
 ## How To Contribute
-See [here](https://github.com/RoboticsURJC/JdeRobot/wiki/How-To-Contribute).
+If you want to upload your code to JdeRobot [here](https://github.com/RoboticsURJC/JdeRobot/wiki/How-To-Contribute) you have a little guide that explains the basis of git committing and pushing.
 
 ## Chrooted environment
 In order to make jails in ubuntu you can follow this tutorial.
