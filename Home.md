@@ -1,5 +1,13 @@
 # Welcome to the JdeRobot wiki!
 
+
+## How To Contribute
+See [here](https://github.com/RoboticsURJC/JdeRobot/wiki/How-To-Contribute).
+
+## Chrooted environment
+In order to make jails in ubuntu you can follow this tutorial.
+[How to make jails in Ubuntu](https://github.com/JdeRobot/JdeRobot/wiki/Create-a-chrooted-environment).
+
 ## Releases
 
 * [JdeRobot 5.5.0 summary (March 2017)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.5.0)
@@ -13,6 +21,3 @@
 * [JdeRobot 5.2.3 (22th February 2014)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_523)
 * [JdeRobot 5.2.2 (4th February 2014)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_522)
 * [JdeRobot 5.2.1 (21th October de 2013)](http://redmine.jderobot.org/projects/jderobot/wiki/Jderobot_521)
-
-## How To Contribute
-See [here](https://github.com/RoboticsURJC/JdeRobot/wiki/How-To-Contribute).
