@@ -1,1 +1,1 @@
-See [Hello World Application](https://doc.zeroc.com/display/Ice/Hello+World+Application) and [Writing an Ice Application with C++](https://zeroc.com/doc/Ice-3.2b/manual/Hello.4.3.html) for getting started.
+See [Hello World Application](https://doc.zeroc.com/display/Ice/Hello+World+Application) and [Writing an Ice Application with C++](https://doc.zeroc.com/pages/viewpage.action?pageId=16715986) for getting started.
