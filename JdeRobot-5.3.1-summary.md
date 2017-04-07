@@ -21,7 +21,6 @@
 *    [PR #362] Added GreenArDrone2 model and improved the lighting of dronecampeones.world
 *    [PR #364] Refactor refereeViewer.
 *    [PR #366] Moved recorder2 and replayer2 from testing to stable
-*    [PR #304] New feature: resourcelocator library. Used to find files given a filename, used to find .glade files.
 *    [PR #305] Update: changed introrob_qt to kobukiViewer. Deleted teaching oriented features.
 *    [PR #310] New distribution folders added. Tools and drivers folders instead components folder. Will be migrated progressively
 *    [PR #326] Added easyIceLib in the rest of the JdeRobot components.
