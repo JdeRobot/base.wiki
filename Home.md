@@ -10,6 +10,7 @@ In order to make jails in ubuntu you can follow this tutorial.
 
 ## Releases
 
+* [JdeRobot 5.5.2 summary (April 2017)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.5.2)
 * [JdeRobot 5.5.0 summary (March 2017)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.5.0)
 * [JdeRobot 5.4.2 summary (November 2016)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.4.2)
 * [JdeRobot 5.4.1 summary (October 2016)](https://github.com/JdeRobot/JdeRobot/wiki/JdeRobot-5.4.1)
