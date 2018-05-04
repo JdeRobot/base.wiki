@@ -78,7 +78,7 @@ This manual will follow the steps specified in the [official page of Ubuntu](htt
 
     And comment the /home line:
 
-    ```
+```
 # fstab: static file system information for chroots.
 # Note that the mount point will be prefixed by the chroot path
 # (CHROOT_PATH)
