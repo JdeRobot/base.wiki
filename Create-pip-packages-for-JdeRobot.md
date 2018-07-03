@@ -10,7 +10,7 @@ First of all you will need this directory tree:
         |_ setup.py
         |_ setup.cfg
 
-The content of my_module is the source code of you python application (it can contain submodules, don't forget all the __init__.py files!!)
+The content of my_module is the source code of you python application (it can contain submodules, don't forget all the ```__init__.py``` files!!)
 In the setup.py file, you can configure different metadata for the package as: dependencies with other pip packages, version number of the package, descriptions, etc. Here's an example of the setup.py file (adapted from [this repository](https://github.com/pypa/sampleproject)):
 
 ```
