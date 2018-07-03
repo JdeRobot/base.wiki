@@ -294,3 +294,11 @@ repository: https://upload.pypi.org/legacy/
 username: your_username
 password: your_pass
 ```
+
+## RESOURCES
+
+This is a very basic tutorial, if you want to know more about the pip package creation I let you some useful links:
+
+José Barahona python packaging tutorial: https://github.com/jgbarah/presentations/tree/master/pip-packages
+Official documentation of python packaging: https://packaging.python.org/tutorials/packaging-projects/
+Sample project if you want to test this tutorial: https://github.com/pypa/sampleproject
